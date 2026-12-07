@@ -1,0 +1,4 @@
+#Sat Dec 05 22:02:37 PKT 2026
+base.0=D\:\\Antigravity\\BrioJot\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

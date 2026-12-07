@@ -1,0 +1,56 @@
+com.usmanini.briojot.app-activity-1.9.3-0 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\173accb7810a21540c5708dfbdff020f\transformed\activity-1.9.3\res
+com.usmanini.briojot.app-core-ktx-1.13.1-1 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\1812f2463a106becbcbf901e2259bcc7\transformed\core-ktx-1.13.1\res
+com.usmanini.briojot.app-core-1.13.1-2 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\1e8d28ae8ac1d7b960655687cf9507d6\transformed\core-1.13.1\res
+com.usmanini.briojot.app-ui-geometry-release-3 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\204de76a0beab17ad5978ffdee244542\transformed\ui-geometry-release\res
+com.usmanini.briojot.app-profileinstaller-1.3.1-4 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\24bee69583ecb3250338e6035cfcb4d8\transformed\profileinstaller-1.3.1\res
+com.usmanini.briojot.app-lifecycle-runtime-release-5 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\2869b6231be161b1ebfdede13eaa6ea2\transformed\lifecycle-runtime-release\res
+com.usmanini.briojot.app-ui-release-6 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\2bd7cea4a3af0c77ab8e29cde92951b6\transformed\ui-release\res
+com.usmanini.briojot.app-ui-unit-release-7 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\3440194b33951567ac7c4e105b962d43\transformed\ui-unit-release\res
+com.usmanini.briojot.app-navigation-runtime-ktx-2.8.8-8 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\3c5a6a8c3f7733b9991ab9e8ae878ecf\transformed\navigation-runtime-ktx-2.8.8\res
+com.usmanini.briojot.app-navigation-compose-2.8.8-9 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\3d699f6a107be13bbc314651717ed47c\transformed\navigation-compose-2.8.8\res
+com.usmanini.briojot.app-activity-ktx-1.9.3-10 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\43a93736326b06fc2787a48f00d52289\transformed\activity-ktx-1.9.3\res
+com.usmanini.briojot.app-navigation-runtime-2.8.8-11 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\456c169b30c85fd1e60705385ad4b7f6\transformed\navigation-runtime-2.8.8\res
+com.usmanini.briojot.app-material-icons-core-release-12 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\47534fc00a1a1e156d6c6968443be8bc\transformed\material-icons-core-release\res
+com.usmanini.briojot.app-savedstate-ktx-1.2.1-13 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\4fb026470aa6d1d346c93b99a7e259c5\transformed\savedstate-ktx-1.2.1\res
+com.usmanini.briojot.app-lifecycle-viewmodel-savedstate-2.8.5-14 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\52411bf82d4cb0fe4ce6d73c01e18bec\transformed\lifecycle-viewmodel-savedstate-2.8.5\res
+com.usmanini.briojot.app-runtime-saveable-release-15 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\5593bf3e814afbfe21d7e9d5457e8a74\transformed\runtime-saveable-release\res
+com.usmanini.briojot.app-material-ripple-release-16 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\5b564c88c0284bf40d15a2a5322564d9\transformed\material-ripple-release\res
+com.usmanini.briojot.app-ui-graphics-release-17 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\5d3c3082d8e79fafe31fd5a94603aee7\transformed\ui-graphics-release\res
+com.usmanini.briojot.app-core-runtime-2.2.0-18 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\5e858601f703a47182114641841b6de9\transformed\core-runtime-2.2.0\res
+com.usmanini.briojot.app-sqlite-2.4.0-19 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\612fed6c9e21d2a183b7601bfba9316a\transformed\sqlite-2.4.0\res
+com.usmanini.briojot.app-foundation-layout-release-20 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\61ad578a6da069d67d42aa43df2596ce\transformed\foundation-layout-release\res
+com.usmanini.briojot.app-animation-core-release-21 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\64920165161383fec36c449b2fee9b75\transformed\animation-core-release\res
+com.usmanini.briojot.app-ui-text-release-22 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\65ad720e250bdd375e90d169d107363d\transformed\ui-text-release\res
+com.usmanini.briojot.app-startup-runtime-1.1.1-23 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\68040f7f24a48ddbb9f2c9486d4c006e\transformed\startup-runtime-1.1.1\res
+com.usmanini.briojot.app-runtime-release-24 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\693a617407e63236190c767efd055ed4\transformed\runtime-release\res
+com.usmanini.briojot.app-lifecycle-process-2.8.5-25 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\6ed5593c534312aa583b553851eb6060\transformed\lifecycle-process-2.8.5\res
+com.usmanini.briojot.app-navigation-common-ktx-2.8.8-26 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\753433094073847ce757bc431de57c18\transformed\navigation-common-ktx-2.8.8\res
+com.usmanini.briojot.app-activity-compose-1.9.3-27 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\7b60632d3f148ca67b7392d2a4b84b3d\transformed\activity-compose-1.9.3\res
+com.usmanini.briojot.app-lifecycle-livedata-core-2.8.5-28 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\7bce29bd397177bfa4e58cdfe9b36ad2\transformed\lifecycle-livedata-core-2.8.5\res
+com.usmanini.briojot.app-navigation-common-2.8.8-29 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\7c60b3972332198ec695ed50b8cf0e64\transformed\navigation-common-2.8.8\res
+com.usmanini.briojot.app-lifecycle-viewmodel-compose-release-30 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\7d499ddd921b71f6433cefb673f50a18\transformed\lifecycle-viewmodel-compose-release\res
+com.usmanini.briojot.app-room-ktx-2.6.1-31 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\863c65dd28c35bbf6fd9b015b08bd072\transformed\room-ktx-2.6.1\res
+com.usmanini.briojot.app-lifecycle-viewmodel-ktx-2.8.5-32 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\893155282e49df48e92cc5f71d682819\transformed\lifecycle-viewmodel-ktx-2.8.5\res
+com.usmanini.briojot.app-material-icons-extended-release-33 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\8edd5eab1f9e78a617046fe13d8e12c2\transformed\material-icons-extended-release\res
+com.usmanini.briojot.app-animation-release-34 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\930ed675a7e30ae0f324f25d8b28cab0\transformed\animation-release\res
+com.usmanini.briojot.app-sqlite-framework-2.4.0-35 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\956093de3971b25f6243640ab13de4a4\transformed\sqlite-framework-2.4.0\res
+com.usmanini.briojot.app-graphics-path-1.0.1-36 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\9d2c549b735352ba8d55a7f683636a88\transformed\graphics-path-1.0.1\res
+com.usmanini.briojot.app-room-runtime-2.6.1-37 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\a9210f6101c6b1a541b9e95a37ea5212\transformed\room-runtime-2.6.1\res
+com.usmanini.briojot.app-ui-util-release-38 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\ac4297893b0460da8028ddd654d2cfd4\transformed\ui-util-release\res
+com.usmanini.briojot.app-savedstate-1.2.1-39 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\b57f0742b572469f1af6c2e525630f38\transformed\savedstate-1.2.1\res
+com.usmanini.briojot.app-emoji2-1.3.0-40 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\b5fd3235546405f83ebd1f02338305dc\transformed\emoji2-1.3.0\res
+com.usmanini.briojot.app-customview-poolingcontainer-1.0.0-41 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\b694d3c0b3f01091be66e6f642fa903b\transformed\customview-poolingcontainer-1.0.0\res
+com.usmanini.briojot.app-ui-tooling-preview-release-42 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\ca19b63c803ae93bb4b448e80583c979\transformed\ui-tooling-preview-release\res
+com.usmanini.briojot.app-material3-release-43 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\e900851320e9de8d12534d96a846074f\transformed\material3-release\res
+com.usmanini.briojot.app-lifecycle-runtime-ktx-release-44 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\ed5ce5b6b629e213aab939a76168a134\transformed\lifecycle-runtime-ktx-release\res
+com.usmanini.briojot.app-lifecycle-runtime-compose-release-45 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\f00ec6e326d7e9ad13eb8488b2668f77\transformed\lifecycle-runtime-compose-release\res
+com.usmanini.briojot.app-foundation-release-46 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\f09ed7a1202cc3e1241b0c63b2b6628b\transformed\foundation-release\res
+com.usmanini.briojot.app-annotation-experimental-1.4.1-47 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\f2c89e6d42c033b960284d6403160ed2\transformed\annotation-experimental-1.4.1\res
+com.usmanini.briojot.app-lifecycle-viewmodel-release-48 C:\Users\Engr Ammar Official\.gradle\caches\8.9\transforms\fd682bd4d12b1c673acbb730bb6f4635\transformed\lifecycle-viewmodel-release\res
+com.usmanini.briojot.app-resValues-49 D:\Antigravity\BrioJot\app\build\generated\res\resValues\release
+com.usmanini.briojot.app-packageReleaseResources-50 D:\Antigravity\BrioJot\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.usmanini.briojot.app-packageReleaseResources-51 D:\Antigravity\BrioJot\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.usmanini.briojot.app-merged-not-compiled-resources-52 D:\Antigravity\BrioJot\app\build\intermediates\merged-not-compiled-resources\release
+com.usmanini.briojot.app-release-53 D:\Antigravity\BrioJot\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.usmanini.briojot.app-main-54 D:\Antigravity\BrioJot\app\src\main\res
+com.usmanini.briojot.app-release-55 D:\Antigravity\BrioJot\app\src\release\res

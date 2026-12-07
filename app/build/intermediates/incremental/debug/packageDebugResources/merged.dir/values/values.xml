@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#0F766E</color>
+    <color name="studio_background">#F8F9FA</color>
+    <string name="app_name">BrioJot</string>
+    <style name="Theme.BrioJot" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/studio_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
